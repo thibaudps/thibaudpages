@@ -661,6 +661,49 @@
       "image": "public/images/projects/filledulac2.webp",
       "description": "Cover de l'album \"Rêves Éveillés\" pour L'Échappée Belle.\nL'idée était de dire beaucoup avec très peu. Pas de décor, pas d'effets, juste une image qui raconte l'évasion sans avoir besoin de l'expliquer.\nLa typo reste discrète, elle accompagne sans voler la vedette. C'est souvent le plus dur: savoir s'arrêter.\nUn projet réalisé dans le cadre de ma formation.",
       "year": "2025"
+    },
+    {
+      "titleEn": "L'Arche BD - Brand Identity",
+      "reader": {
+        "ratio": 0.7
+      },
+      "cropZoom": 1.1,
+      "descriptionEn": "For [L'Arche BD](https://www.canalbd.net/arche-bd/), a new comic book shop in Saint-Genis-Pouilly, I designed the complete identity: logo, a custom-drawn \"Arche BD\" typeface, colour palette, signage and social media templates.\n\nThe challenge was to find a voice that feels both warm and composed, and a system flexible enough to live day to day, from the shop window to new-release posts.\n\nThe kraft paper, torn sheets and stickers are there to echo the handmade feel of the place.\n\nWhat I take away from it is the joy of building tools rather than just an image: an identity the team can make their own, week after week.",
+      "onSale": false,
+      "cropX": 50,
+      "cropY": 50,
+      "href": "#",
+      "cat": "Identity",
+      "title": "L'Arche BD - Identité Graphique",
+      "images": [
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-01.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-02.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-03.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-04.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-05.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-06.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-07.png"
+        },
+        {
+          "media": "/public/images/projects/arche-bd-carrousel-09.png"
+        }
+      ],
+      "image": "/public/images/projects/arche_1.png",
+      "description": "Pour [L'Arche BD](https://www.canalbd.net/arche-bd/) , nouvelle librairie de Saint-Genis-Pouilly, j’ai conçu l’identité complète : logo, typographie « Arche BD » dessinée sur-mesure, palette, signalétique et gabarits pour les réseaux.\n\n\nLe défi était de trouver une voix à la fois chaleureuse et posée, et un système assez souple pour vivre au quotidien, de la vitrine aux posts de nouveautés.\n\n\nLe papier kraft, les feuilles déchirées et les stickers sont là pour rappeler le côté fait main du lieu.\n\nCe que je retiens, c’est le plaisir de construire des outils plutôt qu’une simple image : une identité que l’équipe peut s’approprier semaine après semaine.",
+      "year": "2026"
     }
   ]
 }
