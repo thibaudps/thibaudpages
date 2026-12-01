@@ -225,9 +225,28 @@ function updatePageMeta() {
     pageKey = window.location.pathname.includes('confidentialite') ? 'privacy' : 'legal';
   }
 
-  document.title = t('meta.' + pageKey + '.title');
   const descMeta = document.querySelector('meta[name="description"]');
-  if (descMeta) descMeta.setAttribute('content', t('meta.' + pageKey + '.description'));
+
+  // Titre et description écrits dans le HTML de la page (optimisés SEO).
+  // Mémorisés au premier passage ; pjax.js les met à jour à chaque page.
+  const root = document.documentElement;
+  if (root.dataset.metaTitle === undefined) {
+    root.dataset.metaTitle = document.title;
+    root.dataset.metaDesc = descMeta ? descMeta.getAttribute('content') || '' : '';
+  }
+
+  // En français : on garde ceux du HTML (avant, ils étaient remplacés
+  // par des titres génériques, et Google indexait la version générique).
+  if (getCurrentLang() === 'fr') {
+    document.title = root.dataset.metaTitle || t('meta.' + pageKey + '.title');
+    if (descMeta) descMeta.setAttribute('content', root.dataset.metaDesc || t('meta.' + pageKey + '.description'));
+    return;
+  }
+
+  // En anglais : titres traduits (ceux du projet sur une page /projet/)
+  const deeplink = document.getElementById('project-deeplink');
+  document.title = (deeplink && deeplink.dataset.titleEn) || t('meta.' + pageKey + '.title');
+  if (descMeta) descMeta.setAttribute('content', (deeplink && deeplink.dataset.descEn) || t('meta.' + pageKey + '.description'));
 }
 
 // Initialise la langue au chargement (et met à jour les attributs)
@@ -312,6 +331,19 @@ function mdToHTML(md) {
 // Le JSON est édité via Decap CMS (/admin/). On le fetch au
 // démarrage et on l'injecte dans CONFIG.projects en adaptant
 // le format pour qu'il matche l'ancienne structure de config.js.
+// Même fonction que slugify() dans seo-prerender.js : les deux DOIVENT
+// rester identiques (c'est elle qui donne l'adresse /projet/<slug>).
+function slugify(s) {
+  return String(s || '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/&/g, ' et ')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 80)
+    .replace(/-+$/g, '') || 'projet';
+}
+
 async function loadProjectsFromCMS() {
   try {
     const response = await fetch('data/projets.json', { cache: 'no-store' });
@@ -321,8 +353,14 @@ async function loadProjectsFromCMS() {
       throw new Error('Format projets.json invalide');
     }
 
+    const usedSlugs = new Map();
     CONFIG.projects = data.projects.map(p => {
+      const baseSlug = slugify(p.title);
+      const slugCount = (usedSlugs.get(baseSlug) || 0) + 1;
+      usedSlugs.set(baseSlug, slugCount);
+
       const normalized = {
+        slug: slugCount === 1 ? baseSlug : `${baseSlug}-${slugCount}`,
         title: p.title,
         titleEn: p.titleEn,
         cat: p.cat,
@@ -558,6 +596,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Singe animé (page contact uniquement, géré en interne)
   initContactSinge();
+
+  // Page /projet/<slug> : ouvre la modale du projet
+  openDeepLinkedProject();
 });
 
 // Quand on change de page via pjax (sans rechargement),
@@ -576,6 +617,7 @@ document.addEventListener('pjax:loaded', e => {
   initProjectModal();
   initLangButton();
   initContactSinge();
+  openDeepLinkedProject();
 
   // Re-bind le curseur custom pour les éléments fraîchement injectés
   // (about-text, contact-sections, etc.) et reset l'état .hov au cas où
@@ -1009,7 +1051,7 @@ function renderProjects(projects) {
       : '';
 
     return `
-      <a class="project-card" href="${p.href}" data-cat="${p.cat}" data-index="${i}" style="${cardStyle}">
+      <a class="project-card" href="${p.slug ? '/projet/' + p.slug : p.href}" data-cat="${p.cat}" data-index="${i}" style="${cardStyle}">
         <div class="card-img">${imgContent}</div>
         ${saleBadge}
         <div class="card-body">
@@ -1200,6 +1242,18 @@ function openProjectModal(projectIndex, sourceCard) {
 
   // Initialise le carrousel si présent
   initCarousel(inner);
+}
+
+// Sur une page /projet/<slug> (générée au build), ouvre directement
+// la modale du projet par-dessus la grille.
+function openDeepLinkedProject() {
+  const marker = document.getElementById('project-deeplink');
+  if (!marker || marker.dataset.opened === '1') return;
+  const idx = CONFIG.projects.findIndex(p => p.slug === marker.dataset.slug);
+  if (idx < 0) return;
+  marker.dataset.opened = '1';
+  const card = document.querySelector(`.project-card[data-index="${idx}"]`);
+  openProjectModal(idx, card);
 }
 
 function closeProjectModal() {

@@ -16,6 +16,7 @@ const fs = require('fs');
 const path = require('path');
 
 const SITE_URL = 'https://thibaudpages.com';
+const seo = require('./seo-prerender.js');
 
 // Fallback : date du jour au format YYYY-MM-DD (si fichier introuvable)
 const today = new Date().toISOString().split('T')[0];
@@ -143,9 +144,36 @@ for (const page of pages) {
 `;
 }
 
+// Une URL par page projet (/projet/<slug>), générée par seo-prerender.js
+const projectPages = seo.getProjects();
+const projectsLastmod = getLastMod('data/projets.json', 'projets.html');
+for (const p of projectPages) {
+  xml += `
+  <url>
+    <loc>${p.url}</loc>
+    <lastmod>${projectsLastmod}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>`;
+  for (const src of p.gallery) {
+    if (/\.(mp4|webm|mov)$/i.test(src)) continue;
+    const imageUrl = /^https?:\/\//i.test(src) ? src : `${SITE_URL}/${src.replace(/^\//, '')}`;
+    xml += `
+    <image:image>
+      <image:loc>${xmlEscape(imageUrl)}</image:loc>
+      <image:title>${xmlEscape(p.title)}</image:title>
+    </image:image>`;
+  }
+  xml += `
+  </url>
+`;
+}
+
 xml += `</urlset>
 `;
 
 // Écrit le fichier
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), xml, 'utf8');
-console.log(`✓ sitemap.xml généré (${projects.length} projets indexés)`);
+console.log(`✓ sitemap.xml généré (${projects.length} projets indexés, ${projectPages.length} pages projet)`);
+
+// Pages projet + contenu lisible par les robots (voir seo-prerender.js)
+seo.run();

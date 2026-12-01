@@ -4,28 +4,91 @@
 
   <url>
     <loc>https://thibaudpages.com/</loc>
-    <lastmod>2026-05-13</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://thibaudpages.com/projets.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <loc>https://thibaudpages.com/projets</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche_1.png</image:loc>
+      <image:title>L&apos;Arche BD - Brand Identity</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel_1.png</image:loc>
+      <image:title>20th Anniversary - Vespa Classic Club Geneva</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/post-louve.png</image:loc>
+      <image:title>La Louve - Brand Identity</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire_1.png</image:loc>
+      <image:title>Nuit Noire Tattoo Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-1-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/lino_print_2026_mockup.webp</image:loc>
+      <image:title>Floral Linocut</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/echapeebelle.webp</image:loc>
+      <image:title>Album cover for &quot;Rêves Éveillés&quot;</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/logo-musee2.webp</image:loc>
+      <image:title>Musée de la Magie Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoirevignette.webp</image:loc>
+      <image:title>Nuit Noire Tattoo &quot;An ongoing collaboration&quot;</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/jolan1.webp</image:loc>
+      <image:title>Jolan Chappaz Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/petit-poucet_1.webp</image:loc>
+      <image:title>Le Petit Poucet - Illustrated Layout</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/petitesirene.webp</image:loc>
+      <image:title>La Petite Sirène Poster</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/lunawave.svg</image:loc>
+      <image:title>Lunawave Retreats Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/dernierperiple.webp</image:loc>
+      <image:title>One Last Journey</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane.webp</image:loc>
+      <image:title>&apos;La Voie de la Savane&apos; Podcast</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/hopi.webp</image:loc>
       <image:title>Hopi dans son Jardin</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/savane.webp</image:loc>
-      <image:title>Podcast La Voie de la Savane</image:title>
+      <image:loc>https://thibaudpages.com/public/images/projects/loneassembly.webp</image:loc>
+      <image:title>Lone Assembly Album Release</image:title>
     </image:image>
     <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/bdlegumes1.webp</image:loc>
       <image:title>Eat Veggies Comic Strip</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/deuxparts3.webp</image:loc>
+      <image:title>Easter at Deux Parts et d&apos;Autres</image:title>
     </image:image>
     <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/juliette1.webp</image:loc>
@@ -36,75 +99,561 @@
       <image:title>Lost Alien Paintings</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/filleforet2.webp</image:loc>
+      <image:title>Bzopse Background</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/semainier.webp</image:loc>
       <image:title>Children Weekly Planner</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/loneassembly.webp</image:loc>
-      <image:title>Lone Assembly Album Release</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/deuxparts3.webp</image:loc>
-      <image:title>Easter at Deux Parts et d'Autres</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/filleforet2.webp</image:loc>
-      <image:title>Bzopse Background</image:title>
+      <image:loc>https://thibaudpages.com/public/images/projects/memory.svg</image:loc>
+      <image:title>English Learning Memory</image:title>
     </image:image>
     <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/sargane1.webp</image:loc>
       <image:title>La Sargane Identity</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/lunawave.svg</image:loc>
-      <image:title>Lunawave Retreats Logo</image:title>
+      <image:loc>https://thibaudpages.com/public/images/projects/forestretreat.webp</image:loc>
+      <image:title>Forest Retreat</image:title>
     </image:image>
     <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/corgi.svg</image:loc>
       <image:title>Corgi Parade Poster</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/petitesirene.webp</image:loc>
-      <image:title>La Petite Sirène Poster</image:title>
+      <image:loc>https://thibaudpages.com/public/images/projects/chillfroggy2.webp</image:loc>
+      <image:title>Chill Froggy</image:title>
     </image:image>
     <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/petitnicolas.webp</image:loc>
       <image:title>Le Petit Nicolas Poster</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/memory.svg</image:loc>
-      <image:title>Memory Apprentissage Anglais</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/jolan1.webp</image:loc>
-      <image:title>Jolan Chappaz Website</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/chillfroggy2.webp</image:loc>
-      <image:title>Chill Froggy</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://thibaudpages.com/public/images/projects/filledulac2.webp</image:loc>
       <image:title>Lake Girl</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://thibaudpages.com/public/images/projects/forestretreat.webp</image:loc>
-      <image:title>Forest Retreat</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://thibaudpages.com/about.html</loc>
-    <lastmod>2026-05-13</lastmod>
+    <loc>https://thibaudpages.com/tools</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/about</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://thibaudpages.com/contact.html</loc>
-    <lastmod>2026-05-13</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://thibaudpages.com/contact</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
+  <url>
+    <loc>https://thibaudpages.com/mentions-legales</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/confidentialite</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/l-arche-bd-identite-graphique</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-01.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-02.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-03.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-04.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-05.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-06.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-07.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/arche-bd-carrousel-09.png</image:loc>
+      <image:title>L&apos;Arche BD - Identité Graphique</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/20-ans-du-vespa-classic-club-geneve</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel_1.png</image:loc>
+      <image:title>20 ans du Vespa Classic Club Genève</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel-final_2.png</image:loc>
+      <image:title>20 ans du Vespa Classic Club Genève</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel-final_3.png</image:loc>
+      <image:title>20 ans du Vespa Classic Club Genève</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel-final_4.png</image:loc>
+      <image:title>20 ans du Vespa Classic Club Genève</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel-final_5.png</image:loc>
+      <image:title>20 ans du Vespa Classic Club Genève</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/caroussel-final_6.png</image:loc>
+      <image:title>20 ans du Vespa Classic Club Genève</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/la-louve-identite-graphique</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/post-louve_1.png</image:loc>
+      <image:title>La Louve - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/post-louve_2.png</image:loc>
+      <image:title>La Louve - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/post-louve_3.png</image:loc>
+      <image:title>La Louve - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/post-louve_4.png</image:loc>
+      <image:title>La Louve - Identité Graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/post-louve_6.png</image:loc>
+      <image:title>La Louve - Identité Graphique</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/site-web-de-nuit-noire-tattoo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire_2.png</image:loc>
+      <image:title>Site web de Nuit Noire Tattoo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire_3.png</image:loc>
+      <image:title>Site web de Nuit Noire Tattoo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire_4.png</image:loc>
+      <image:title>Site web de Nuit Noire Tattoo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire_5.png</image:loc>
+      <image:title>Site web de Nuit Noire Tattoo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire_7.png</image:loc>
+      <image:title>Site web de Nuit Noire Tattoo</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/little-guys</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-1-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-2-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-3-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-4-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-5-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/little-guys-6-post.webp</image:loc>
+      <image:title>Little Guys</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/linogravure-fleurie</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/vase.webp</image:loc>
+      <image:title>Linogravure Fleurie</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/cover-de-l-album-reves-eveilles</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/reveseveilles.webp</image:loc>
+      <image:title>Cover de l&apos;album &quot;Rêves Éveillés&quot;</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/logo-pour-le-musee-de-la-magie</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/logo-musee.webp</image:loc>
+      <image:title>Logo pour le Musée de la Magie</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/nuit-noire-tattoo-une-collaboration-au-long-cours</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire2.webp</image:loc>
+      <image:title>Nuit Noire Tattoo &quot;Une collaboration au long cours&quot;</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoire3.webp</image:loc>
+      <image:title>Nuit Noire Tattoo &quot;Une collaboration au long cours&quot;</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/nuitnoireportecle.webp</image:loc>
+      <image:title>Nuit Noire Tattoo &quot;Une collaboration au long cours&quot;</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/site-web-de-jolan-chappaz</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/le-petit-poucet-mise-en-page-illustree</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/petit-poucet_1.webp</image:loc>
+      <image:title>Le Petit Poucet - mise en page illustrée</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/affiche-de-la-petite-sirene</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/petitesirene.webp</image:loc>
+      <image:title>Affiche de La Petite Sirène</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/logo-pour-lunawave-retreats</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/lunawave.svg</image:loc>
+      <image:title>Logo pour Lunawave Retreats</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/le-dernier-periple</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/dernierperiple.webp</image:loc>
+      <image:title>Le Dernier Périple</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/podcast-la-voie-de-la-savane</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane6.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane7.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane1.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane2.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane3.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane4.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/savane5.webp</image:loc>
+      <image:title>Podcast « La Voie de la Savane »</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/hopi-dans-son-jardin</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/hopi.webp</image:loc>
+      <image:title>Hopi dans son Jardin</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/affiche-pour-la-sortie-d-album-de-lone-assembly</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/loneassembly.webp</image:loc>
+      <image:title>Affiche pour la sortie d&apos;album de Lone Assembly</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/bande-dessinee-manger-de-saison</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/bdlegumes.webp</image:loc>
+      <image:title>Bande dessinée « Manger de saison »</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/paques-chez-deux-parts-et-d-autres</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/deuxparts1.webp</image:loc>
+      <image:title>Pâques chez Deux Parts et d&apos;Autres</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/deuxparts2.webp</image:loc>
+      <image:title>Pâques chez Deux Parts et d&apos;Autres</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/character-design-de-jeu-video</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/juliette4.webp</image:loc>
+      <image:title>Character design de jeu vidéo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/juliette2.webp</image:loc>
+      <image:title>Character design de jeu vidéo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/juliette3.webp</image:loc>
+      <image:title>Character design de jeu vidéo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/juliette1.webp</image:loc>
+      <image:title>Character design de jeu vidéo</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/peintures-d-extraterrestres-perdus</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/muchaalien.webp</image:loc>
+      <image:title>Peintures d&apos;extraterrestres perdus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/babletalien.webp</image:loc>
+      <image:title>Peintures d&apos;extraterrestres perdus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/keithalien.webp</image:loc>
+      <image:title>Peintures d&apos;extraterrestres perdus</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/decor-pour-bzopse</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/filleforet1.webp</image:loc>
+      <image:title>Décor pour Bzopsé</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/semainier-pour-enfants</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/semainier2.webp</image:loc>
+      <image:title>Semainier pour enfants</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/memory-apprentissage-anglais</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/memory.svg</image:loc>
+      <image:title>Memory apprentissage anglais</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/identite-visuelle-pour-la-sargane</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/sargane2.webp</image:loc>
+      <image:title>Identité visuelle pour La Sargane</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/sargane3.webp</image:loc>
+      <image:title>Identité visuelle pour La Sargane</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/retraite-en-foret</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/forestretreat.webp</image:loc>
+      <image:title>Retraite en Forêt</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/affiche-parade-d-halloween-des-corgis</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/corgi.svg</image:loc>
+      <image:title>Affiche Parade d&apos;Halloween des Corgis</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/la-balancoire</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/chillfroggy.webp</image:loc>
+      <image:title>La Balançoire</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/affiche-pour-le-petit-nicolas</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/petitnicolas.webp</image:loc>
+      <image:title>Affiche pour Le Petit Nicolas</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://thibaudpages.com/projet/la-fille-du-lac</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://thibaudpages.com/public/images/projects/filledulac.webp</image:loc>
+      <image:title>La Fille du Lac</image:title>
+    </image:image>
+  </url>
 </urlset>

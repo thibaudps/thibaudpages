@@ -208,6 +208,9 @@
 
       // Met à jour le titre et l'URL
       document.title = newPage.title;
+      // Titre/description d'origine de la page (utilisés par updatePageMeta)
+      document.documentElement.dataset.metaTitle = newPage.title || '';
+      document.documentElement.dataset.metaDesc = newPage.metaDescription || '';
       if (addToHistory) history.pushState({ url }, '', url);
       window.scrollTo(0, 0);
 
@@ -314,6 +317,8 @@
   // ── Intercepte les clics sur les liens internes ──────────
   function bindClicks() {
     document.body.addEventListener('click', e => {
+      // Clic déjà géré ailleurs (ex : carte projet qui ouvre la modale)
+      if (e.defaultPrevented) return;
       const link = e.target.closest('a');
       if (!link || !shouldHandleLink(link)) return;
 
@@ -345,6 +350,8 @@
     document.body.addEventListener('mouseover', e => {
       const link = e.target.closest('a');
       if (!link || !shouldHandleLink(link)) return;
+      // Les cartes projet ouvrent une modale : inutile de précharger leur page
+      if (link.classList.contains('project-card')) return;
       const href = link.getAttribute('href');
       if (!pageCache.has(href)) {
         fetchPage(href).catch(() => {});
